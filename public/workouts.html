@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitBuilder | My Workouts</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="workouts.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="dumbbell.svg">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="dumbbell.svg" alt="">
+            <h1>FitBuilder<span>.</span></h1>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="workouts.html" class="active" aria-current="page">My Workouts</a>
+            <a href="about.html">About</a>
+            <a href="help.html">Help</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pageIntro">
+
+            <h2>My Workouts.</h2>
+        
+            <p>Your goals, your progress, and your routines.
+                All in one place.</p>
+        
+            <a href="index.html#exerciseFinder" class="lightButton">
+                Build a Workout
+            </a>
+        
+        </section>
+
+        <section class="contentSection">
+
+            <h2>Workout Overview</h2>
+            <p id="workoutCount">Loading workouts...</p>
+
+            <div id="chartContainer">
+                <canvas id="muscleChart" role="img"
+                    aria-label="Chart of saved exercises by muscle group"
+                    aria-describedby="chartSummary">
+                </canvas>
+            </div>
+
+            <p id="chartSummary"></p>
+
+        </section>
+
+        <section>
+
+            <h2>Saved Workouts
+                <p>
+                    FitBuilder currently uses a shared workout library.
+                    Saved routines are visible to all visitors.
+                    Please do not include personal or sensitive information.
+                </p>
+            </h2>
+            <p id="workoutStatus" role="status" aria-live="polite"></p>
+
+            <div id="savedWorkouts"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FitBuilder. | INST377 Final Project | 2026</p>
+        <p>Fitness made simple and accessible.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitBuilder | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="exercises.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="dumbbell.svg">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="dumbbell.svg" alt="">
+            <h1>FitBuilder<span>.</span></h1>
+        </a>
+        <nav>
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="workouts.html">My Workouts</a>
+            <a href="about.html">About</a>
+            <a href="help.html">Help</a>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <section class="pageIntro">
+
+            <h2>Your strength. Your routine.</h2>
+        
+            <p>Create workouts that match your goals,
+                your pace, and your lifestyle.</p>
+        
+        </section>
+        
+        <div class="features">
+        
+            <a href="#exerciseFinder" class="featureCard">
+        
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" aria-hidden="true">
+        
+                    <circle cx="10" cy="10" r="6"/>
+                    <path d="M15 15L21 21"/>
+        
+                </svg>
+        
+                <span>Find Exercises</span>
+        
+            </a>
+        
+            <a href="#currentWorkout" class="featureCard">
+        
+                <img src="dumbbell.svg" alt="">
+        
+                <span>Build Workouts</span>
+        
+            </a>
+        
+            <a href="workouts.html" class="featureCard">
+        
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.8"
+                    stroke-linejoin="round" aria-hidden="true">
+        
+                    <path d="M6 3H18V21L12 17L6 21Z"/>
+        
+                </svg>
+        
+                <span>Saved Routines</span>
+        
+            </a>
+        
+        </div>
+        
+
+        <section id="exerciseFinder">
+
+            <h2>Exercise Finder</h2>
+            <p>Discover movement that works for you.
+                Find exercises based on your goals,
+                experience, and available equipment.</p>
+
+            <form id="searchForm">
+
+                <label for="search">Search Exercises</label>
+                <input type="text" id="search" placeholder="Search by exercise name">
+
+                <div class="filters">
+
+                    <div>
+                        <label for="muscle">Muscle Group</label>
+                        <select id="muscle">
+                            <option value="">All Muscle Groups</option>
+                            <option value="chest">Chest</option>
+                            <option value="back">Back</option>
+                            <option value="biceps">Biceps</option>
+                            <option value="triceps">Triceps</option>
+                            <option value="shoulders">Shoulders</option>
+                            <option value="quadriceps">Quadriceps</option>
+                            <option value="hamstrings">Hamstrings</option>
+                            <option value="abdominals">Abdominals</option>
+                            <option value="glutes">Glutes</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="equipment">Equipment</label>
+                        <select id="equipment">
+                            <option value="">All Equipment</option>
+                            <option value="body only">Bodyweight</option>
+                            <option value="dumbbell">Dumbbell</option>
+                            <option value="barbell">Barbell</option>
+                            <option value="machine">Machine</option>
+                            <option value="cable">Cable</option>
+                            <option value="kettlebells">Kettlebells</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="level">Difficulty</label>
+                        <select id="level">
+                            <option value="">All Levels</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="expert">Expert</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="buttonGroup">
+                    <button type="submit">Find Exercises</button>
+                    <button type="reset" class="secondaryButton">Clear Filters</button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="workoutSection" id="currentWorkout">
+            <h2>Explore Exercises</h2>
+            <p id="status" role="status" aria-live="polite"></p>
+            <div id="exerciseResults"></div>
+        </section>
+
+        <section class="workoutSection">
+            <h2>Your Current Workout</h2>
+            <p>Add exercises to begin building your workout.</p>
+
+            <div id="selectedExercises"></div>
+
+            <form id="workoutForm">
+                <label for="workoutName">Workout Name</label>
+                <input type="text" id="workoutName"
+                    placeholder="Example: Upper Body Day" required>
+
+                <button type="submit">Save Workout</button>
+            </form>
+
+            <a href="workouts.html">View Saved Workouts</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FitBuilder. | INST377 Final Project | 2026</p>
+        <p>Fitness made simple and accessible.</p>
+    </footer>
+
+</body>
+
+</html>

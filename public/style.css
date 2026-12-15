@@ -1,0 +1,516 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #FFF9FC;
+    color: #2B1F28;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header and Logo */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 6%;
+    border-bottom: 2px solid #F6D8E7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #2B1F28;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: #8E5A78;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #2B1F28;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 25px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #F6D8E7;
+    color: #2B1F28;
+}
+
+/* Main Content */
+
+main {
+    width: 88%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+section {
+    margin-bottom: 30px;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 28px;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    line-height: 1.4;
+}
+
+/* Page Introduction */
+
+.pageIntro {
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+.pageIntro h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.pageIntro p {
+    color: #8E5A78;
+    font-size: 18px;
+    max-width: 750px;
+}
+
+/* Feature Icons */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.featureCard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: #FCEFF5;
+    border: 1px solid #F6D8E7;
+    border-radius: 14px;
+    padding: 20px;
+    color: #2B1F28;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.featureCard svg,
+.featureCard img {
+    width: 32px;
+    height: 32px;
+    color: #8E5A78;
+    flex-shrink: 0;
+}
+
+.featureCard:hover {
+    background-color: #F6D8E7;
+}
+
+/* Content Sections */
+
+#exerciseFinder,
+.contentSection {
+    background-color: #ffffff;
+    border: 1px solid #F6D8E7;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 4px 16px rgba(142, 90, 120, 0.07);
+}
+
+#exerciseFinder h2,
+.contentSection h2 {
+    color: #8E5A78;
+}
+
+/* Forms and Filters */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #8E5A78;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #2B1F28;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #76636F;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Buttons */
+
+button,
+.darkButton,
+.lightButton {
+    display: inline-block;
+    background-color: #C67BA4;
+    color: #2B1F28;
+    border: 2px solid #C67BA4;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    min-height: 44px;
+    transition: background-color 0.2s;
+}
+
+button:hover,
+.darkButton:hover,
+.lightButton:hover {
+    background-color: #8E5A78;
+    border-color: #8E5A78;
+    color: #ffffff;
+}
+
+.secondaryButton {
+    background-color: transparent;
+    border-color: #8E5A78;
+    color: #8E5A78;
+}
+
+.secondaryButton:hover {
+    background-color: #F6D8E7;
+    color: #2B1F28;
+}
+
+.buttonGroup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Exercise Results */
+
+#exerciseResults {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.exerciseCard,
+.workoutCard {
+    background-color: #FCEFF5;
+    border: 1px solid #F6D8E7;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(142, 90, 120, 0.06);
+    transition: border-color 0.2s;
+}
+
+.exerciseCard:hover,
+.workoutCard:hover {
+    border-color: #C67BA4;
+}
+
+.exerciseCard::before {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 15px;
+    background-image: url("dumbbell.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.exerciseCard h3,
+.workoutCard h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.exerciseCard p {
+    margin: 6px 0;
+}
+
+.exerciseCard button {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #8E5A78;
+    border-color: #8E5A78;
+    color: #ffffff;
+}
+
+.exerciseCard button:hover {
+    background-color: #2B1F28;
+    border-color: #2B1F28;
+}
+
+.exerciseCard details {
+    margin: 18px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #8E5A78;
+}
+
+/* Current Workout */
+
+.workoutSection {
+    background-color: #F6D8E7;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #C67BA4;
+}
+
+.selectedExercise {
+    background-color: #FFF9FC;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.selectedExercise input {
+    max-width: 150px;
+}
+
+#workoutForm {
+    margin: 25px 0;
+}
+
+#workoutForm input {
+    max-width: 500px;
+}
+
+#workoutForm button {
+    display: block;
+    background-color: #8E5A78;
+    border-color: #8E5A78;
+    color: #ffffff;
+}
+
+#workoutForm button:hover {
+    background-color: #2B1F28;
+    border-color: #2B1F28;
+}
+
+.workoutSection a {
+    color: #2B1F28;
+    font-weight: bold;
+}
+
+/* Saved Workouts */
+
+#savedWorkouts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.workoutCard {
+    border-top: 4px solid #C67BA4;
+}
+
+.workoutCard li {
+    margin-bottom: 10px;
+}
+
+#chartContainer {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+#chartSummary {
+    color: #8E5A78;
+    text-align: center;
+}
+
+/* About and Help Pages */
+
+.contentSection li {
+    margin-bottom: 10px;
+}
+
+.contentSection details {
+    background-color: #FCEFF5;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.contentSection a {
+    color: #8E5A78;
+    font-weight: bold;
+}
+
+.contentSection .darkButton {
+    background-color: #8E5A78;
+    border-color: #8E5A78;
+    color: #ffffff;
+    margin-top: 10px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #F6D8E7;
+    color: #2B1F28;
+    border-top: 1px solid #C67BA4;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #2B1F28;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none;
+    }
+
+}
+
+/* Tablet Screens */
+
+@media screen and (max-width: 900px) {
+
+    #exerciseResults {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featureCard {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pageIntro h2 {
+        font-size: 36px;
+    }
+
+}
+
+/* Mobile Screens */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 4px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .pageIntro h2 {
+        font-size: 32px;
+    }
+
+    .pageIntro p {
+        font-size: 16px;
+    }
+
+    .features {
+        gap: 8px;
+    }
+
+    .featureCard {
+        padding: 12px 5px;
+        font-size: 12px;
+    }
+
+    .filters,
+    #exerciseResults,
+    #savedWorkouts {
+        grid-template-columns: 1fr;
+    }
+
+    #exerciseFinder,
+    .workoutSection,
+    .contentSection {
+        padding: 20px;
+    }
+
+}
