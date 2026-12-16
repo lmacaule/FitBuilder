@@ -64,7 +64,7 @@ function displayExercises(exercises) {
     results.innerHTML = '';
 
     if (exercises.length === 0) {
-        status.textContent = 'No exercises found. Try different filters.';
+        status.textContent = 'No matching exercises found. Try clearing your search or changing your filters.';
         return;
     }
 
@@ -93,12 +93,17 @@ function displayExercises(exercises) {
 
         const equipment = document.createElement('p');
 
+        const equipmentNames = (exercise.equipment || []).map(function(item) {
+            return item.name;
+        });
+        
         equipment.textContent = 'Equipment: ' +
-            (exercise.equipment || 'Not specified');
+            (equipmentNames.join(', ') || 'Not specified');
 
         const difficulty = document.createElement('p');
-        difficulty.textContent = 'Difficulty: ' + 
-            (exercise.difficultyLevel || 'Not specified');
+
+        difficulty.textContent = 'Difficulty: ' +
+    (exercise.difficultyLevel || 'Not specified');
 
         const details = document.createElement('details');
         const summary = document.createElement('summary');
