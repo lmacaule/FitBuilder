@@ -1,11 +1,9 @@
 ## FitBuilder Developer Manual
-
 ### Installation
 
 FitBuilder was built using HTML, CSS, JavaScript, Node.js,
-Express, and Supabase. I used the Week 13 sample application
-provided by Professor Anmol Dash as the starting point for
-the project.
+Express, and Supabase. I used the Week 13 sample provided by Professor Anmol Dash 
+as the starting point for the project.
 
 To set up the application locally:
 
@@ -185,7 +183,7 @@ There are currently no PATCH, PUT, or DELETE endpoints.
 - The chart displays saved exercises, not exercises that
   users have actually completed.
 - Server-side input validation is limited.
-- Full browser and accessibility testing has not been completed.
+- Full browser compatibility testing has not been completed.
 
 ### Future Development
 
@@ -206,4 +204,4 @@ Other improvements for future versions include:
 - Adding pagination to exercise search results.
 - Improving back-end input validation.
 - Adding automated tests.
-- Testing accessibility and compatibility on more devices.
+- Testing compatibility on more devices.
