@@ -15,7 +15,7 @@ their sets and reps, and save their workout for later. I wanted the website to
 be simple, welcoming, and easy to navigate without overwhelming users with too 
 much information.
 
-[Visit FitBuilder](https://fit-builder-inst377.vercel.app)
+[Try FitBuilder](https://fit-builder-inst377.vercel.app)
 
 ## Target Browsers
 
