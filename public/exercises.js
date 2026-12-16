@@ -4,7 +4,7 @@ var selectedExercises = [];
 // Retrieve exercises from the backend
 async function getExercises() {
 
-    const search = document.getElementById('search').value;
+    const search = document.getElementById('search').value.trim();
     const muscle = document.getElementById('muscle').value;
     const equipment = document.getElementById('equipment').value;
     const level = document.getElementById('level').value;
@@ -98,7 +98,7 @@ function displayExercises(exercises) {
 
         const difficulty = document.createElement('p');
         difficulty.textContent = 'Difficulty: ' + 
-            (exercise.level || 'Not specified');
+            (exercise.difficultyLevel || 'Not specified');
 
         const details = document.createElement('details');
         const summary = document.createElement('summary');
@@ -335,7 +335,7 @@ async function saveWorkout(event) {
             icon: 'error',
             title: 'Something Went Wrong',
             text: 'Unable to save your workout. Please try again.',
-            confirmButtonColor: '#8E5A78'
+            confirmButtonColor: '#111111'
         });
 
     }
