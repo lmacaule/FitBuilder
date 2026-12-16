@@ -420,29 +420,6 @@ footer p {
     margin: 5px;
 }
 
-/* Accessibility */
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-summary:focus-visible {
-    outline: 3px solid #2B1F28;
-    outline-offset: 4px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    * {
-        transition: none;
-    }
-
-}
-
 /* Tablet Screens */
 
 @media screen and (max-width: 900px) {
